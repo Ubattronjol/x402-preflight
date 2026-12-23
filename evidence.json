@@ -1,0 +1,33 @@
+{
+  "network": "stellar:testnet",
+  "account": "GDPTI332OSWTLZILW4VZ6DQREHBQLDMKP6ESDRQJI4ILD7EQD7C6BUVL",
+  "explorerAccount": "https://stellar.expert/explorer/testnet/account/GDPTI332OSWTLZILW4VZ6DQREHBQLDMKP6ESDRQJI4ILD7EQD7C6BUVL",
+  "proofTx": "f2e855febff69a5a85ec6e2dacd45cd4db87f287c761270b4b6a53d97ce7c823",
+  "proofTxExplorer": "https://stellar.expert/explorer/testnet/tx/f2e855febff69a5a85ec6e2dacd45cd4db87f287c761270b4b6a53d97ce7c823",
+  "ledger": 6254357,
+  "trustlineTx": "54edc5c4a0570f9cd0fbfba06492c6674d1d120a60e49cff48ba75a3c622ea94",
+  "usdcIssuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+  "usdcContract": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+  "balances": [
+    {
+      "asset": "USDC",
+      "balance": "1.9900000"
+    },
+    {
+      "asset": "XLM",
+      "balance": "9999.2350330"
+    }
+  ],
+  "recordedAt": "2026-12-15T00:43:58.334Z",
+  "x402Settlement": {
+    "url": "https://stellar.org/x402-demo/api/protected/testnet",
+    "payer": "GDPTI332OSWTLZILW4VZ6DQREHBQLDMKP6ESDRQJI4ILD7EQD7C6BUVL",
+    "transaction": "50e031034ed872c08d80840cd42151351163355a58e7d0604c4d504b680f01db",
+    "explorer": "https://stellar.expert/explorer/testnet/tx/50e031034ed872c08d80840cd42151351163355a58e7d0604c4d504b680f01db",
+    "successful": true,
+    "recordedAt": "2026-12-15T00:45:24.131Z",
+    "ledger": 6254374
+  },
+  "pathPaymentTx": "3e89e6d7a030fba9e5860ca56d47d2aa87b93a5c8441fa96746d8d05457f4ce2",
+  "friendbotTx": "f7b82b556e4f2849edd4b149b16525baef5b6bf9889bad7780b61bd6dcc67645"
+}
