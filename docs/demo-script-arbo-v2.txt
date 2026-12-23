@@ -1,0 +1,7 @@
+So, AI agents can now pay for APIs on Stellar, using x four oh two. Sounds great, right? But paying blind... that's dangerous. The price hides in a base sixty-four header, the asset is just a contract address, and the amounts? Tiny units nobody reads.
+
+That's why we built x four oh two Preflight. Think of it as a doctor, before your agent pays. It probes the endpoint, without paying a cent. Decodes the challenge. Then checks everything: the scheme, the network, the asset, the amount against your cap, the payee, the timeout, fee sponsorship, even your balance. Here? Every check passes. Safe to pay.
+
+Now watch this. Same endpoint, but now it asks for five U S D C. That's a hundred times the cap! Preflight says: do not pay. And it shows you exactly why. Wrong asset contract? Rejected the same way, before any money moves.
+
+It runs in C I, and inside agent tool loops, with J S O N output and exit codes. And it only pays, when every single check passes. On Stellar testnet, it already settled a real x four oh two payment, fee sponsored. x four oh two Preflight: probe, before your agent pays.
